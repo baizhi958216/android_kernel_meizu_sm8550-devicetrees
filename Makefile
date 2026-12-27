@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-2.0-only
-vendor := $(srctree)/$(src)
+vendor := $(src)
 
 ifneq "$(wildcard $(vendor)/meizu)" ""
 	subdir-y += meizu
